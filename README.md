@@ -1,6 +1,6 @@
 # João Gabriel Fernandes
 
-Information Systems student at CESAR School, Recife. I mostly write Rust, and I'm into programming languages, type systems, functional programming and Linux desktop tooling. I also build websites as a freelancer.
+Information Systems student at CESAR School, Recife. My main thing is programming languages: compilers, interpreters, type systems and functional programming, mostly in Rust. I also hack on Linux desktop tooling and build websites as a freelancer.
 
 ### Featured
 
@@ -35,6 +35,6 @@ Information Systems student at CESAR School, Recife. I mostly write Rust, and I'
 
 ---
 
-Rust · OCaml · Haskell · TypeScript · Python · C++ · Linux
+Compilers · Type systems · Rust · OCaml · Haskell · TypeScript · Python · C++ · Linux
 
 [LinkedIn](https://linkedin.com/in/joaogabrielfer28/) · [Email](mailto:joaogabrielfer28@gmail.com)
